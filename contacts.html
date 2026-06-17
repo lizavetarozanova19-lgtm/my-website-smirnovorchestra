@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Оркестр им. П.И. Смирнова</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="header-inner">
+
+                    <div class="logo-block">
+                        <img src="images/logo.png" class="logo" alt="">
+                        <div class="logo-text">
+                            Оркестр<br>
+                            им. П. И. Смирнова
+                        </div>
+                    </div>
+
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="about.html">Об оркестре</a></li>
+                            <li><a href="news.html">Новости</a></li>
+                            <li><a href="events.html">Мероприятия</a></li>
+                            <li><a href="gallery.html">Галерея</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <div class="container">
+                <a href="index.html">Главная</a>
+                <span>></span>
+                <span>Контакты</span>
+            </div>
+        </nav>
+
+        <div class="mobile-menu">
+            <span class="logo-block">
+                <img src="images/logo.png" class="logo" alt="">
+                    <div class="logo-text">
+                    Оркестр<br> им. П. И. Смирнова
+                </div>
+            </span>
+            <div class="close-menu">×</div>
+            <a href="index.html">Главная</a>
+            <a href="about.html">Об оркестре</a>
+            <a href="news.html">Новости</a>
+            <a href="events.html">Мероприятия</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+
+        <section>
+            <div class="container">
+                <h2>Контакты</h2>
+            <div class="contacts-top">
+            
+            <div class="contacts-info">
+
+                <p>
+                    г. Санкт-Петербург,<br>
+                    наб. канала Грибоедова д. 9
+                </p>
+    
+                <p>
+                    +7 (921) 375-89-73
+                </p>
+    
+                <p>
+                    ПН-СБ 10:00-21:00<br>
+                    ВС выходной
+                </p>
+                <p>Как добраться</p>
+            
+
+                <div class="map-section">
+                    
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.6367591343712!2d30.326941500000007!3d59.9381694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310fa9540495%3A0xc53c752452175c0d!2z0J7RgNC60LXRgdGC0YAg0LjQvC4g0J_QsNCy0LvQsCDQmNCy0LDQvdC-0LLQuNGH0LAg0KHQvNC40YDQvdC-0LLQsA!5e0!3m2!1sru!2sru!4v1781603397604!5m2!1sru!2sru" 
+                    width="600" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+                <div class="socials">
+                    <h3>Соц. сети</h3>        
+                    <div class="social-icons">
+                    <a href="https://vk.com/smirnovorchestra">
+                        <img src="images/vk.png" alt="ВКонтакте">
+                    </a>
+                    <a href="https://t.me/pavel_smirnov_orchestra">
+                        <img src="images/telegram.png" alt="Telegram">
+                    </a>
+                    <a href="http://youtube.com/user/SmirnovOrchestra">
+                        <img src="images/youtube.png">
+                    </a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="feedback">
+            <div class="container">
+
+            <h2>Обратная связь</h2>
+    
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Ваши ФИО"
+                >
+            
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Ваш номер телефона"
+                >
+            
+                <textarea
+                    id="message"
+                    placeholder="Комментарий"
+                ></textarea>
+            
+                <button type="submit" class="submit-btn">
+                    Отправить
+                </button>
+            
+                <div id="formStatus"></div>
+            
+            </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+            <p>©2026 Оркестр им. П. И. Смирнова</p>
+            </div>
+        </footer>
+        <script src="js/script.js"></script>
+</body>
+</html>
